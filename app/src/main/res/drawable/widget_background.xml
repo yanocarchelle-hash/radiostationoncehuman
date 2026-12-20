@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Base obsidian-charcoal translucent panel matching the artifact -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="315"
+                android:centerColor="#F20F1413"
+                android:endColor="#F50A0D0C"
+                android:startColor="#F2121D1B"
+                android:type="linear" />
+            <corners android:radius="4dp" />
+        </shape>
+    </item>
+
+    <!-- Top-left stardust teal ambient glow matching the sidebar header -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:centerX="0.06"
+                android:centerY="0.08"
+                android:endColor="#00000000"
+                android:gradientRadius="190dp"
+                android:startColor="#5522C1A3"
+                android:type="radial" />
+            <corners android:radius="4dp" />
+        </shape>
+    </item>
+
+    <!-- Bottom-center stardust teal deck glow under the Play/Pause circle -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:centerX="0.52"
+                android:centerY="1.0"
+                android:endColor="#00000000"
+                android:gradientRadius="140dp"
+                android:startColor="#4822C1A3"
+                android:type="radial" />
+            <corners android:radius="4dp" />
+        </shape>
+    </item>
+
+    <!-- Subtle top-right cool rim glow -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:centerX="0.96"
+                android:centerY="0.05"
+                android:endColor="#00000000"
+                android:gradientRadius="110dp"
+                android:startColor="#264BE8C9"
+                android:type="radial" />
+            <corners android:radius="4dp" />
+        </shape>
+    </item>
+
+    <!-- Crisp tactical hairline border -->
+    <item>
+        <shape android:shape="rectangle">
+            <solid android:color="@android:color/transparent" />
+            <corners android:radius="4dp" />
+            <stroke
+                android:width="1dp"
+                android:color="#803B524C" />
+        </shape>
+    </item>
+
+    <!-- Thin bottom glowing accent hairline -->
+    <item
+        android:bottom="0dp"
+        android:gravity="bottom"
+        android:height="1.5dp"
+        android:left="14dp"
+        android:right="14dp">
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="0"
+                android:centerColor="#884BE8C9"
+                android:endColor="#004BE8C9"
+                android:startColor="#004BE8C9"
+                android:type="linear" />
+        </shape>
+    </item>
+</layer-list>

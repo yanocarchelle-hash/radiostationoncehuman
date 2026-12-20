@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Outer soft stardust glow ring -->
+    <item>
+        <shape android:shape="oval">
+            <solid android:color="#2E4BE8C9" />
+            <size
+                android:width="48dp"
+                android:height="48dp" />
+        </shape>
+    </item>
+    <!-- Main glowing circular play/pause button matching the artifact -->
+    <item
+        android:bottom="3dp"
+        android:left="3dp"
+        android:right="3dp"
+        android:top="3dp">
+        <shape android:shape="oval">
+            <gradient
+                android:endColor="#FF1BA38A"
+                android:gradientRadius="26dp"
+                android:startColor="#FF52EECA"
+                android:type="radial" />
+            <stroke
+                android:width="1dp"
+                android:color="#B3B8FFF0" />
+        </shape>
+    </item>
+</layer-list>

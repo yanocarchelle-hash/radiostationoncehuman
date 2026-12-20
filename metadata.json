@@ -1,0 +1,6 @@
+{
+  "name": "Echo Radio",
+  "description": "Atmospheric music player with local storage, folder import, stream links, playlists, and offline caching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

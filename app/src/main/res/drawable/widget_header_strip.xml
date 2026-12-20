@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Horizontal fading Stardust Teal glow matching active Music Library tab -->
+    <item>
+        <shape android:shape="rectangle">
+            <gradient
+                android:angle="0"
+                android:centerColor="#441A6D60"
+                android:endColor="#000D1412"
+                android:startColor="#CC22C1A3"
+                android:type="linear" />
+        </shape>
+    </item>
+    <!-- Crisp bright left edge bar -->
+    <item
+        android:gravity="start"
+        android:width="3dp">
+        <shape android:shape="rectangle">
+            <solid android:color="#FF68FFE4" />
+        </shape>
+    </item>
+</layer-list>

@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Diamond resonance outer frame -->
+    <path
+        android:fillColor="#FF22C1A3"
+        android:pathData="M54,24 L84,54 L54,84 L24,54 Z M54,31 L31,54 L54,77 L77,54 Z" />
+    <!-- Center equalizer signal bars -->
+    <path
+        android:fillColor="#FFEDF3F1"
+        android:pathData="M51.5,39 L56.5,39 L56.5,69 L51.5,69 Z" />
+    <path
+        android:fillColor="#FF48E5C2"
+        android:pathData="M42,46 L47,46 L47,62 L42,62 Z" />
+    <path
+        android:fillColor="#FF48E5C2"
+        android:pathData="M61,46 L66,46 L66,62 L61,62 Z" />
+</vector>
